@@ -1,0 +1,320 @@
+{
+  "platform": "视频号",
+  "keywords": [
+    {
+      "keyword": "全屋定制多少钱一平米2026最新报价",
+      "category": "价格预算型",
+      "intent": "信息型",
+      "estimated_search_volume": "高",
+      "competition": "高",
+      "rationale": "视频号 35-50 岁人群在决策前最关心的核心问题；带年份后缀符合视频号搜一搜对'新鲜度'的偏好，且匹配人群严肃求证的检索习惯",
+      "source_hint": "知乎《家装全屋定制价格清单（2025年）》、太平洋家居网产品库、索菲亚装修攻略页都以'多少钱一平米'为高频长尾"
+    },
+    {
+      "keyword": "100平全屋定制大概多少钱明细",
+      "category": "价格预算型",
+      "intent": "信息型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "新浪家居、房天下知识库均以'100平米 3-5 万'作为对标户型；视频号家庭决策者偏爱'具体平米+明细'的稳重表达",
+      "source_hint": "新浪新闻《装修定制多少钱合适？价格明细与避坑指南》、房天下《全屋定制价格表 选择技巧》"
+    },
+    {
+      "keyword": "全屋定制按投影面积还是展开面积划算",
+      "category": "价格预算型",
+      "intent": "比价型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "整木网、佰丽爱家攻略均把'计价方式'列为第一坑；35+ 业主在视频号搜一搜会用完整长句问句进行比较",
+      "source_hint": "整木网《全屋定制怎么算价格？又有哪些猫腻》、佰丽爱家全屋定制收费报价表详解"
+    },
+    {
+      "keyword": "全屋定制报价单隐藏增项有哪些",
+      "category": "价格预算型",
+      "intent": "避坑型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "知乎《报价单里藏着3个隐形消费》、搜狐《4个增项陷阱》均为爆款；视频号稳重风格特别适合'报价单逐项拆解'类长视频",
+      "source_hint": "知乎专栏《全屋定制报价单里，藏着3个隐形消费》、搜狐《全屋定制增项揭秘》"
+    },
+    {
+      "keyword": "爱格板做全屋定制贵不贵值不值",
+      "category": "板材材质型",
+      "intent": "决策型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "腾龙别墅、知乎万字干货都把爱格板单列对比；'值不值'是 40+ 业主的典型口语化句式，视频号搜一搜匹配良好",
+      "source_hint": "腾龙别墅《全屋定制柜子板材：爱格板/克诺斯邦/国产ENF对比》、知乎《全屋定制：一文解决所有小白老白的疑惑》"
+    },
+    {
+      "keyword": "爱格板和克诺斯邦哪个更环保",
+      "category": "板材材质型",
+      "intent": "比价型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "两大进口板材对比是知乎/腾龙别墅长青话题；35-50 岁人群对'品牌对品牌'的对比视频接受度最高",
+      "source_hint": "腾龙别墅板材对比页、住小帮《克诺斯邦/万花禾香优缺点》"
+    },
+    {
+      "keyword": "ENF级板材和F4星到底哪个好",
+      "category": "板材材质型",
+      "intent": "信息型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "知乎专栏《环保标准 爱格板F4星跟国标ENF之争》、宁波东论同题热帖说明这是真实困惑；视频号家庭决策者关注健康环保",
+      "source_hint": "知乎《全屋定制环保标准-爱格板F****（F4星）跟国标ENF之争》、宁波东论《做全屋定制到底哪种板材最环保》"
+    },
+    {
+      "keyword": "颗粒板和多层板做衣柜哪个耐用",
+      "category": "板材材质型",
+      "intent": "比价型",
+      "estimated_search_volume": "高",
+      "competition": "高",
+      "rationale": "知乎/吉屋网/河北市监局多篇科普长青文；'耐用'比'环保'更击中 40 岁以上业主对寿命的焦虑",
+      "source_hint": "知乎《颗粒板vs多层板，一篇文章搞清楚》、河北省市场监督管理局《全屋定制板材早知道》"
+    },
+    {
+      "keyword": "全屋定制甲醛检测报告怎么看真假",
+      "category": "板材材质型",
+      "intent": "避坑型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "稳重型视频号选题：教家长'如何核对 CMA 报告'，强信任感；目前小红书已饱和但视频号还少",
+      "source_hint": "佰丽爱家《ENF级板材是什么》、木言老邹《ENF级板材是什么》提醒'要看气候箱法报告'"
+    },
+    {
+      "keyword": "全屋定制工厂店和品牌店区别在哪",
+      "category": "工厂直营型",
+      "intent": "决策型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "知乎《坐标深圳 选品牌店还是工厂店》、V2EX多帖都问这个；35-50 岁决策者比年轻人更需要'品牌 vs 工厂'稳妥说法",
+      "source_hint": "知乎《坐标深圳，想做全屋定制，选品牌店还是工厂店好？》、V2EX《基装快完成了，求推荐全屋定制》"
+    },
+    {
+      "keyword": "广州全屋定制工厂可以参观吗",
+      "category": "工厂直营型",
+      "intent": "本地服务型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "深圳市监管/家在深圳论坛多次提'走进工厂'活动；视频号'探厂直播'是高ROI落地形式",
+      "source_hint": "家在深圳装修板块'走进工厂'活动公告、青瓜传媒《视频号家居行业运营策略》提出探厂内容"
+    },
+    {
+      "keyword": "工厂直营全屋定制比品牌店便宜多少",
+      "category": "工厂直营型",
+      "intent": "比价型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "惠州绿森林等本地工厂宣称'同等品质低20-30%'，正是视频号家庭决策者最想验证的具体数字",
+      "source_hint": "绿森林全屋定制官网《选择家具定制工厂应注意什么》、知乎《全屋定制 工厂直营/源头工厂》"
+    },
+    {
+      "keyword": "源头工厂全屋定制怎么找避免被骗",
+      "category": "工厂直营型",
+      "intent": "避坑型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "中华网2026 年文章直接以'哪里找没有中间商'为标题；视频号 35-50 岁人群对'被骗'敏感",
+      "source_hint": "中华网《揭秘2026年可靠的定制家具工厂》、抖音搜索'广东全屋定制工厂推荐'"
+    },
+    {
+      "keyword": "新中式全屋定制护墙板效果图",
+      "category": "风格设计型",
+      "intent": "展示型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "住小帮《现代轻奢新中式 银梨木护墙板》案例阅读量高；视频号35+人群对新中式接受度最高，护墙板视觉感强",
+      "source_hint": "住小帮《不被定义的现代轻奢新中式》、知乎《全屋定制+护墙板，这么装太惊艳》"
+    },
+    {
+      "keyword": "全屋定制现代极简风格客厅电视柜",
+      "category": "风格设计型",
+      "intent": "展示型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "全友/箭牌等品牌官网案例库均以'极简电视柜'为分类入口；视频号偏好稳重展示型成片",
+      "source_hint": "全友家居案例《110㎡意式三居》、太平洋家居《箭牌全屋定制榻榻米》"
+    },
+    {
+      "keyword": "护墙板加全屋定制大概多少钱",
+      "category": "风格设计型",
+      "intent": "信息型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "知乎《全屋定制+护墙板》爆款讨论页 + 价格问题组合，是视频号搜一搜典型长尾",
+      "source_hint": "知乎《全屋定制+护墙板，这么装太惊艳》、刷子库《2023 全屋定制设计干货资料库》"
+    },
+    {
+      "keyword": "全屋定制颜色搭配深色木地板配什么柜门",
+      "category": "风格设计型",
+      "intent": "决策型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "稳重家庭决策者更愿在视频号搜'颜色搭配'而非'风格高级感'；具体场景化问句搜索竞争小",
+      "source_hint": "易高定制家居效果图库、太平洋家居全屋定制效果图分类"
+    },
+    {
+      "keyword": "广州全屋定制工厂直营哪家靠谱",
+      "category": "地域型",
+      "intent": "本地服务型",
+      "estimated_search_volume": "高",
+      "competition": "高",
+      "rationale": "城市吧/家博会网/知乎都以此结构出题；广州是定制家具产业带，本地化检索量最大",
+      "source_hint": "城市吧《全屋定制(工厂直营店) - 广州地图》、家博会网《2020年广州全屋定制公司哪家好》"
+    },
+    {
+      "keyword": "深圳全屋定制一平方多少钱2026",
+      "category": "地域型",
+      "intent": "信息型",
+      "estimated_search_volume": "高",
+      "competition": "高",
+      "rationale": "知乎《深圳全屋定制多少钱一平方》是高赞长青帖；视频号 LBS 流量对'城市+价格'匹配度极高",
+      "source_hint": "知乎《深圳全屋定制多少钱一平方》、博客园《性价比高的全屋定制公司推荐》"
+    },
+    {
+      "keyword": "惠州全屋定制工厂源头厂家",
+      "category": "地域型",
+      "intent": "本地服务型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "大众网2026 年发布的《惠州市全屋定制服务商推荐指南》、绿森林/木思工厂官网证实有真实搜索；惠州关键词竞争较低",
+      "source_hint": "大众网《2026年4月惠州市全屋定制服务商推荐指南》、惠州绿森林全屋定制官网"
+    },
+    {
+      "keyword": "大湾区全屋定制广深惠哪里做最划算",
+      "category": "地域型",
+      "intent": "比价型",
+      "estimated_search_volume": "低",
+      "competition": "低",
+      "rationale": "家在深圳论坛、湾区装修师傅推荐群体现大湾区跨城比价需求；视频号本地标签'大湾区'近一年权重提升",
+      "source_hint": "家在深圳装修板块、blogspot《互相推荐装修师傅群（湾区）》"
+    },
+    {
+      "keyword": "深圳宝安全屋定制工厂上门量尺",
+      "category": "地域型",
+      "intent": "本地服务型",
+      "estimated_search_volume": "低",
+      "competition": "低",
+      "rationale": "区级颗粒度对视频号 LBS 投流非常友好，竞争小，转化率高；'上门量尺'是 40+ 业主关心的服务关键词",
+      "source_hint": "都驰全屋定制官网、家在深圳论坛宝安板块"
+    },
+    {
+      "keyword": "全屋定制套路有哪些常见陷阱",
+      "category": "避坑对比型",
+      "intent": "避坑型",
+      "estimated_search_volume": "高",
+      "competition": "高",
+      "rationale": "腾讯新闻《8大恶心人套路》、佰丽爱家《11条避坑指南》皆爆款；视频号稳重风格用'套路揭秘'选题非常合适",
+      "source_hint": "腾讯新闻《全屋定制8大恶心人套路》、佰丽爱家《11条避坑指南》"
+    },
+    {
+      "keyword": "全屋定制低价签单后加价怎么办",
+      "category": "避坑对比型",
+      "intent": "避坑型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "新浪财经《直播间里的全屋定制：陷阱还是馅饼》、知乎'低价套餐签约后期加价'同主题；具备维权情绪，视频号长视频好讲",
+      "source_hint": "新浪财经《直播间里的全屋定制：是陷阱还是馅饼》、知乎《低价全屋定制的坑千万别踩》"
+    },
+    {
+      "keyword": "全屋定制合同必须写清楚的条款",
+      "category": "避坑对比型",
+      "intent": "避坑型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "知乎《全屋定制签合同 8 大避坑点》、搜狐《6 个细节 谈不超预算》皆有；35-50 岁视频号用户最信任'合同清单'类稳重内容",
+      "source_hint": "知乎《全屋定制签合同，这8大避坑点》、搜狐《全屋定制增项陷阱 6 个细节》"
+    },
+    {
+      "keyword": "全屋定制板材偷换怎么验收",
+      "category": "避坑对比型",
+      "intent": "避坑型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "腾讯新闻 2025-05 文章把'柜门柜体材质偷换'列为第二大套路；视频号验收类内容观看完播率高",
+      "source_hint": "腾讯新闻《全屋定制8大恶心人套路》、知乎《全屋定制避坑终极指南：从选材到验收》"
+    },
+    {
+      "keyword": "小户型全屋定制榻榻米要不要做",
+      "category": "户型场景型",
+      "intent": "决策型",
+      "estimated_search_volume": "高",
+      "competition": "高",
+      "rationale": "知乎《小户型+榻榻米=后悔》、网易《16种奇妙组合》两端观点均爆；视频号35+宝爸宝妈普遍研究榻榻米",
+      "source_hint": "知乎《小户型 + 榻榻米 = 后悔》、网易《榻榻米与柜子的16种奇妙组合》"
+    },
+    {
+      "keyword": "次卧改衣帽间全屋定制方案",
+      "category": "户型场景型",
+      "intent": "决策型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "网易《14天神速搞定全屋定制》、什么值得买《定制榻榻米衣柜》体现次卧改造关注度；视频号'before-after'对比形式适配",
+      "source_hint": "网易《14天神速搞定全屋定制 附各空间尺寸图和价格清单》、什么值得买《定制榻榻米衣柜》"
+    },
+    {
+      "keyword": "三房两厅全屋定制预算清单",
+      "category": "户型场景型",
+      "intent": "信息型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "房天下/新浪新闻给出'120平三室两厅 6-7 万'标杆数字；视频号用户搜带'预算清单'是稳重型代名词",
+      "source_hint": "新浪新闻《装修定制多少钱合适？价格明细》、房天下《全屋定制价格表》"
+    },
+    {
+      "keyword": "二手房翻新全屋定制要不要换橱柜",
+      "category": "户型场景型",
+      "intent": "决策型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "搜狐焦点全友老房翻新攻略、住小帮工地实拍《老房翻新一整个爱住》皆热；视频号35-50 岁刚好是二手房翻新主力",
+      "source_hint": "搜狐焦点《超全二手房改造攻略》、住小帮《工地实拍 老房翻新》"
+    },
+    {
+      "keyword": "L型厨房全屋定制橱柜尺寸怎么定",
+      "category": "户型场景型",
+      "intent": "信息型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "板材选择/橱柜首选多层板的科普视频中常见'L 型厨房'问句；视频号 35+ 主妇决策橱柜时长尾搜索",
+      "source_hint": "知乎《颗粒板和多层板 多层板做橱柜首选》、河北市监局《全屋定制板材早知道》"
+    },
+    {
+      "keyword": "全屋定制工厂直播探厂揭秘生产线",
+      "category": "工厂直营型",
+      "intent": "信息型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "B站《探厂揭秘 原来家居工厂这么做衣柜》、青瓜传媒视频号家居运营策略明确推荐'探厂'选题；视频号差异化机会大",
+      "source_hint": "B站《探厂揭秘！原来家居工厂这么做衣柜（上）》、青瓜传媒《视频号家居行业运营策略》"
+    },
+    {
+      "keyword": "全屋定制售后保修几年靠谱",
+      "category": "其他",
+      "intent": "决策型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "35-50 岁人群对'售后'权重远高于年轻人；多家品牌（顾家、索菲亚）攻略页都将'售后保障'作为关键卖点",
+      "source_hint": "今日家居《当整家陷入价格内卷 顾家整家定制为什么敢谈'放心'》、索菲亚装修攻略页"
+    },
+    {
+      "keyword": "全屋定制交期一般多久能完工",
+      "category": "其他",
+      "intent": "信息型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "工业品网《2026 年青家全屋定制 交期准时与安装师傅》直接命中此问；视频号家庭决策者关注'装修进度'",
+      "source_hint": "工业品网《2026年青家全屋定制靠谱吗，细聊交期准时与安装师傅》、网易《14天神速搞定全屋定制》"
+    },
+    {
+      "keyword": "明码标价全屋定制不增项是真的吗",
+      "category": "价格预算型",
+      "intent": "避坑型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "曼海莲、艺尚整装等品牌官网均以'明码标价/不增项'为核心宣传词；视频号用户带怀疑情绪的长问句搜索常见",
+      "source_hint": "工业品网《曼海莲全案木作靠谱不》、一号设计《高端装修公司全屋定制的价格体系透明化》"
+    }
+  ]
+}

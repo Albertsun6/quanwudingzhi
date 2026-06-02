@@ -1,0 +1,347 @@
+{
+  "platform": "通用 SEO 渠道（百度指数 / 5118 / 知乎 / 齐家网 / 土巴兔 / 住小帮 / 好好住）",
+  "keywords": [
+    {
+      "keyword": "全屋定制一般多少钱",
+      "category": "价格预算型",
+      "intent": "信息型",
+      "estimated_search_volume": "极高",
+      "competition": "高",
+      "rationale": "知乎多个高赞问题直接用这个词当标题，是百度指数核心需求词，最大流量入口，但竞争激烈适合做长尾延展",
+      "source_hint": "知乎问题《全屋定制一般多少钱？》466681810 + 5118 高频长尾"
+    },
+    {
+      "keyword": "全屋定制多少钱一平方",
+      "category": "价格预算型",
+      "intent": "比价型",
+      "estimated_search_volume": "极高",
+      "competition": "高",
+      "rationale": "知乎专栏《全屋定制大概多少钱一平方》是该问法的标准句式，百度搜索下拉常见",
+      "source_hint": "知乎专栏 zhuanlan/422090163 + 百度下拉"
+    },
+    {
+      "keyword": "150平全屋定制大概多少钱",
+      "category": "价格预算型",
+      "intent": "决策型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "知乎热文《全屋定制一般要多少钱？150平为例》带具体面积更精准，转化更高",
+      "source_hint": "知乎专栏 zhuanlan/648689791"
+    },
+    {
+      "keyword": "全屋定制投影面积和展开面积哪个划算",
+      "category": "价格预算型",
+      "intent": "比价型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "住小帮、知乎、建材网都有同名长文，符合\"价格透明\"卖点的天然引流词",
+      "source_hint": "住小帮 6959411592303788582 + 知乎 zhuanlan/490991237"
+    },
+    {
+      "keyword": "全屋定制按延米还是按投影面积",
+      "category": "价格预算型",
+      "intent": "决策型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "知乎答主常用句式，明码标价话题的二级长尾，竞争小但精准",
+      "source_hint": "知乎 zhuanlan/514412677 + 百度相关搜索"
+    },
+    {
+      "keyword": "低价全屋定制的坑",
+      "category": "价格预算型",
+      "intent": "避坑型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "知乎《低价全屋定制的坑千万别踩》直接命中\"明码标价不增项\"卖点的反面流量",
+      "source_hint": "知乎专栏 zhuanlan/5731344577"
+    },
+    {
+      "keyword": "爱格板和克诺斯邦哪个好",
+      "category": "板材材质型",
+      "intent": "比价型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "知乎《板材大PK｜爱格 克诺斯邦 欧松板》专栏验证了这是核心进口板比较词",
+      "source_hint": "知乎 zhuanlan/457327609 + 佰丽爱家 newsdetail-202212051009553021"
+    },
+    {
+      "keyword": "爱格板和国产ENF级哪个好",
+      "category": "板材材质型",
+      "intent": "比价型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "腾龙别墅研究院专文比对，正好对应卖点\"进口板+ENF/F4级\"的转化触发词",
+      "source_hint": "腾龙别墅 tlbssj.com/whole-house-custom-cabinet-board-comparison"
+    },
+    {
+      "keyword": "ENF级板材是什么意思",
+      "category": "板材材质型",
+      "intent": "信息型",
+      "estimated_search_volume": "高",
+      "competition": "低",
+      "rationale": "佰丽爱家百科页《ENF级板材是什么》直接证明该词是百度自然流量入口",
+      "source_hint": "佰丽爱家 AskDtl-1124"
+    },
+    {
+      "keyword": "F4星和ENF级哪个环保",
+      "category": "板材材质型",
+      "intent": "比价型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "知乎专栏《全屋定制环保标准 爱格F**** 跟国标ENF之争》验证为热门长尾",
+      "source_hint": "知乎 zhuanlan/565597753"
+    },
+    {
+      "keyword": "全屋定制板材怎么选",
+      "category": "板材材质型",
+      "intent": "信息型",
+      "estimated_search_volume": "极高",
+      "competition": "高",
+      "rationale": "齐家网/俪曼/佰丽爱家都有同题长文，是板材类目最大流量词",
+      "source_hint": "知乎 zhuanlan/405302074 + 俪曼家居 xinwen/449"
+    },
+    {
+      "keyword": "克诺斯邦板材多少钱一张",
+      "category": "板材材质型",
+      "intent": "决策型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "中享汇成、丽维家知乎答案中常被引用，承接价格+环保双重需求",
+      "source_hint": "丽维家知乎答案 question/359935603/answer/928538409"
+    },
+    {
+      "keyword": "全屋定制工厂直营",
+      "category": "工厂直营型",
+      "intent": "决策型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "城市吧、知乎、博客园均有\"工厂直营\"相关专题，对应核心卖点",
+      "source_hint": "城市吧 gz.city8.com/shopping/855lyb713wgpbf4ec0"
+    },
+    {
+      "keyword": "全屋定制工厂店和品牌店区别",
+      "category": "工厂直营型",
+      "intent": "比价型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "知乎问题《坐标深圳 想做全屋定制 选品牌店还是工厂店好》验证用户搜索意图",
+      "source_hint": "知乎 question/458736158"
+    },
+    {
+      "keyword": "全屋定制工厂直营和门店哪个便宜",
+      "category": "工厂直营型",
+      "intent": "比价型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "博客园\"性价比高的全屋定制公司推荐\"文里反复出现该比较框架",
+      "source_hint": "博客园 cnblogs.com/mygongye/p/19187147"
+    },
+    {
+      "keyword": "全屋定制可以去工厂参观吗",
+      "category": "工厂直营型",
+      "intent": "决策型",
+      "estimated_search_volume": "低",
+      "competition": "低",
+      "rationale": "知乎/深圳工厂自营文章都强调\"亲自去厂里参观考察\"，转化意图强，蓝海长尾",
+      "source_hint": "博客园文 + 知乎深圳工厂店讨论"
+    },
+    {
+      "keyword": "全屋定制现代简约风格",
+      "category": "风格设计型",
+      "intent": "展示型",
+      "estimated_search_volume": "高",
+      "competition": "高",
+      "rationale": "苏宁易购、设计本图片库类目页主推词，是图片/视频内容引流首选",
+      "source_hint": "设计本 shejiben.com/works/t189707 + 苏宁易购岩板电视柜类目"
+    },
+    {
+      "keyword": "全屋定制奶油风衣柜",
+      "category": "风格设计型",
+      "intent": "展示型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "2025-2026 抖音、好好住高热风格词，知乎多篇笔记都已切到\"奶油风\"框架",
+      "source_hint": "知乎 zhuanlan/1951966631510151191（2025避坑指南正文）"
+    },
+    {
+      "keyword": "现代轻奢全屋定制",
+      "category": "风格设计型",
+      "intent": "展示型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "苏宁、千匠一品产品页主推关键词，岩板+电视柜流量都集中在此词",
+      "source_hint": "千匠一品 qj1p.com/goods.php?id=22373"
+    },
+    {
+      "keyword": "新中式全屋定制效果图",
+      "category": "风格设计型",
+      "intent": "展示型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "设计本/新浪家居类目主入口，效果图需求大，适合长尾承接落地页",
+      "source_hint": "新浪家居 jiaju.sina.cn/news/20200914/6711181242328745115"
+    },
+    {
+      "keyword": "广州全屋定制哪家好",
+      "category": "地域型",
+      "intent": "本地服务型",
+      "estimated_search_volume": "高",
+      "competition": "高",
+      "rationale": "家博会网、安居客、知乎三处地域品牌排行榜都用此句式，是大湾区首要本地词",
+      "source_hint": "家博会网 91jiabohui.com/post/624 + 安居客广州"
+    },
+    {
+      "keyword": "广州全屋定制工厂直营店",
+      "category": "地域型",
+      "intent": "本地服务型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "城市吧地图、抖音搜索都收录\"广州+工厂直营店\"组合，意图非常强",
+      "source_hint": "城市吧 gz.city8.com + 抖音搜索 广东全屋定制 工厂推荐"
+    },
+    {
+      "keyword": "深圳南山区全屋定制推荐",
+      "category": "地域型",
+      "intent": "本地服务型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "精英志《2026年深圳南山区全屋定制TOP8》验证为真实存在的地域细分词",
+      "source_hint": "精英志 jingyingzhi.com/news/17083"
+    },
+    {
+      "keyword": "深圳全屋定制工厂店推荐",
+      "category": "地域型",
+      "intent": "本地服务型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "知乎问题《坐标深圳 想做全屋定制 选品牌店还是工厂店好》+博客园专文",
+      "source_hint": "知乎 question/458736158 + 博客园 19187147"
+    },
+    {
+      "keyword": "惠州全屋定制环保板材",
+      "category": "地域型",
+      "intent": "本地服务型",
+      "estimated_search_volume": "低",
+      "competition": "低",
+      "rationale": "西林木业在惠州秋长镇分公司页+抖音搜索惠州环保板材有真实结果，蓝海地域词",
+      "source_hint": "xlmy88.com/qwdzz/qwdzbc + 抖音 惠州环保板材"
+    },
+    {
+      "keyword": "全屋定制避坑指南",
+      "category": "避坑对比型",
+      "intent": "避坑型",
+      "estimated_search_volume": "极高",
+      "competition": "高",
+      "rationale": "知乎、青岛社区、华仿洲多个高权重网站同题文章，是该品类最大\"信任\"型流量",
+      "source_hint": "知乎 zhuanlan/519666971 + zhuanlan/522605357（材质/设计篇）"
+    },
+    {
+      "keyword": "全屋定制隐形增项有哪些",
+      "category": "避坑对比型",
+      "intent": "避坑型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "搜狐《全屋定制增项揭秘》、知乎《报价单里3个隐形消费》验证此问法",
+      "source_hint": "搜狐 sohu.com/a/913755082 + 知乎 zhuanlan/2012846810755007956"
+    },
+    {
+      "keyword": "全屋定制套餐裸柜是什么意思",
+      "category": "避坑对比型",
+      "intent": "避坑型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "29800全屋22平案例反复在知乎/搜狐出现，\"裸柜\"已成标准长尾",
+      "source_hint": "知乎 zhuanlan/354380921（套路前必看）"
+    },
+    {
+      "keyword": "全屋定制见光板要不要收费",
+      "category": "避坑对比型",
+      "intent": "避坑型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "增项陷阱文章中\"见光板\"是高频术语，搜索者购买意图强、竞争弱",
+      "source_hint": "知乎 zhuanlan/2020076345133148099"
+    },
+    {
+      "keyword": "全屋定制和成品家具哪个好",
+      "category": "避坑对比型",
+      "intent": "比价型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "齐家网、艾依格、知乎决策类长文均围绕该对比，是新房客户必看词",
+      "source_hint": "艾依格 aiegle.com/ContentDetailBy7517"
+    },
+    {
+      "keyword": "小户型全屋定制榻榻米",
+      "category": "户型场景型",
+      "intent": "展示型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "什么值得买、住小帮、知乎多篇均以该句式作为标题，户型场景流量入口",
+      "source_hint": "什么值得买 smzdm.com/ju/s4jwl8v + 住小帮 6935302528049349133"
+    },
+    {
+      "keyword": "飘窗榻榻米一体定制",
+      "category": "户型场景型",
+      "intent": "展示型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "诗尼曼、欧派官方都做该词的SEO，对应小户型核心收纳需求",
+      "source_hint": "诗尼曼 snimay.com/article/4163 + 中国日报 欧派飘窗"
+    },
+    {
+      "keyword": "L型厨房橱柜定制尺寸",
+      "category": "户型场景型",
+      "intent": "信息型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "橱柜尺寸 + 户型组合长尾，是新房橱柜设计高频问法",
+      "source_hint": "齐家网 zixun.jia.com/article/511500（定制橱柜衣柜施工流程）"
+    },
+    {
+      "keyword": "二手房翻新全屋定制流程",
+      "category": "户型场景型",
+      "intent": "信息型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "知乎《全屋定制全部流程》+齐家网施工顺序，二手房细分场景蓝海词",
+      "source_hint": "知乎 zhuanlan/133515340 + 齐家网施工流程"
+    },
+    {
+      "keyword": "顶天立地衣柜定制好不好",
+      "category": "户型场景型",
+      "intent": "决策型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "艾依格《衣柜做多深合适》+小户型设计文里高频，户型场景细分长尾",
+      "source_hint": "艾依格 aiegle.com/Article/Details/7716"
+    },
+    {
+      "keyword": "全屋定制十大品牌排行榜2026",
+      "category": "其他",
+      "intent": "比价型",
+      "estimated_search_volume": "极高",
+      "competition": "高",
+      "rationale": "房天下/精英志/齐家旺铺每年更新榜单页，百度核心商业词",
+      "source_hint": "房天下 fang.com/zhishi/jiaju/qg_996511 + 精英志 8098"
+    },
+    {
+      "keyword": "全屋定制环保等级排名",
+      "category": "其他",
+      "intent": "信息型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "对应卖点\"ENF/F4检测报告\"，知乎、佰丽爱家百科都做了此词",
+      "source_hint": "佰丽爱家 AskDtl-1124 + 知乎 565597753"
+    },
+    {
+      "keyword": "全屋定制交期一般多久",
+      "category": "其他",
+      "intent": "信息型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "京东全屋定制自营体验馆文章强调\"交付时效\"，工厂直营卖点天然契合",
+      "source_hint": "品玩 pingwest.com/a/295788（京东全屋定制整家自营）"
+    }
+  ]
+}

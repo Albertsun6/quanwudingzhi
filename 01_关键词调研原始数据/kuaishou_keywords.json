@@ -1,0 +1,338 @@
+{
+  "platform": "快手",
+  "keywords": [
+    {
+      "keyword": "全屋定制9999一口价包安装",
+      "category": "价格预算型",
+      "intent": "比价型",
+      "estimated_search_volume": "高",
+      "competition": "高",
+      "rationale": "快手下沉市场对低价一口价套餐极度敏感，9999/19800/29800是平台高频出现的价格锚点，'包安装'三个字解决老铁最关心的二次收费焦虑",
+      "source_hint": "欧派9999爱家优享套餐、欧派29800搞定全屋案例（星小帮），快手家居转化组件高频文案"
+    },
+    {
+      "keyword": "全屋定制按延米还是投影面积划算",
+      "category": "价格预算型",
+      "intent": "信息型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "快手老铁不懂行业黑话，但又怕被坑，这种'对比划算'类问句完美匹配下沉用户教育需求，老板出镜口播容易做爆款",
+      "source_hint": "知乎及房天下高频问答词、板材百科科普文标题、快手装修类账号常见选题"
+    },
+    {
+      "keyword": "全屋定制20平多少钱明码标价",
+      "category": "价格预算型",
+      "intent": "比价型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "20平投影面积是行业基础套餐尺度，快手用户搜索时会带具体数字+'明码标价'反诈关键词，与品牌'价格透明'卖点契合",
+      "source_hint": "索菲亚/欧派19800套餐均按20平投影面积起算，新浪家居及房天下报价相关词"
+    },
+    {
+      "keyword": "全屋定制不增项不加价真的吗",
+      "category": "价格预算型",
+      "intent": "避坑型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "快手平台对'套路'极敏感，新华网点名直播间套路9999引流后加项，'真的吗'是老铁文化里典型反诈问句",
+      "source_hint": "新华网调查《直播带货工厂直发有多少是真的》、北京密云区政府发布的'一口价陷阱'风险提示"
+    },
+    {
+      "keyword": "爱格板全屋定制多少钱一平",
+      "category": "板材材质型",
+      "intent": "比价型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "爱格板是进口板材高认知品类，快手用户被科普后会主动搜索'多少钱一平'比价，是高转化决策词",
+      "source_hint": "俪曼/未嘉/柯尼等定制品牌官网科普文标题，腾龙别墅研究院进口板对比"
+    },
+    {
+      "keyword": "克诺斯邦和爱格板哪个好",
+      "category": "板材材质型",
+      "intent": "比价型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "两大进口板对比是快手家居博主常见选题，老板出镜手撕样板对比的视频极易出爆款，决策型用户密度高",
+      "source_hint": "百利艾家/俪曼家居/知乎张大妈高频对比文标题"
+    },
+    {
+      "keyword": "ENF级板材全屋定制环保吗",
+      "category": "板材材质型",
+      "intent": "信息型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "ENF是国标最高环保等级，快手宝妈/孕妇/学区房业主对环保焦虑强，可承接品牌'板材健康'卖点",
+      "source_hint": "腾龙别墅设计研究院'国产enf级板差别多大'文章、千年舟环保板材体系宣传"
+    },
+    {
+      "keyword": "板材甲醛检测报告怎么看",
+      "category": "板材材质型",
+      "intent": "信息型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "老板手持检测报告出镜讲解是快手家居信任建立的标准动作，承接品牌'提供检测报告'卖点，可长期复用",
+      "source_hint": "快手装修博主刘老师286.5万粉账号常见选题、行业避坑科普视频"
+    },
+    {
+      "keyword": "广东全屋定制源头工厂直营",
+      "category": "工厂直营型",
+      "intent": "决策型",
+      "estimated_search_volume": "高",
+      "competition": "高",
+      "rationale": "'源头工厂'是快手家居最强信任词之一，广东作为定制家居全国产业带，是搜索集中地，能精准触达全国想避中间商加价的用户",
+      "source_hint": "知乎《来！看看全屋定制源头工厂到底有多香》、搜狐《2026广州家定制源头工厂深度评测》"
+    },
+    {
+      "keyword": "跟我去探厂全屋定制",
+      "category": "工厂直营型",
+      "intent": "展示型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "'跟我去探厂'是快手家居/家电类标准爆款句式，第一人称带入感强，配合老板亲自出镜走车间画面，完播率极高",
+      "source_hint": "新华网调查报道中提及的'工厂直播'内容形态、快手家居日榜账号常见标题句式"
+    },
+    {
+      "keyword": "全屋定制工厂老板亲自出镜",
+      "category": "工厂直营型",
+      "intent": "展示型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "快手老铁文化最吃'老板真人IP'，'老板亲自出镜'是平台标签词，能与代理商/经销商账号形成差异化",
+      "source_hint": "快手家居博主刘老师从线下老板转型286.5万粉案例、艾依格短视频引流加盟案例"
+    },
+    {
+      "keyword": "工厂直发省掉中间商差价",
+      "category": "工厂直营型",
+      "intent": "决策型",
+      "estimated_search_volume": "高",
+      "competition": "高",
+      "rationale": "去中间商是快手电商核心叙事，定制家具客单价高、中间环节多，这条话术天然契合，可做账号slogan级长尾词",
+      "source_hint": "腾讯云开发者社区《三千五就能建生产线工厂直发有多少是真的》、快手F2C模式行业报道"
+    },
+    {
+      "keyword": "全屋定制工厂可以参观吗",
+      "category": "工厂直营型",
+      "intent": "本地服务型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "针对怀疑'工厂直发'真实性的高警觉用户（受新华网曝光影响），'可参观'是消除疑虑的强转化词",
+      "source_hint": "新华网2024年工厂直发造假调查、惠州绿森林全屋定制FAQ内容"
+    },
+    {
+      "keyword": "现代简约全屋定制效果图",
+      "category": "风格设计型",
+      "intent": "信息型",
+      "estimated_search_volume": "高",
+      "competition": "高",
+      "rationale": "现代简约是快手下沉市场最大公约数风格，'效果图'是从浏览到询单转化的关键节点词",
+      "source_hint": "易高家居/林氏木业全屋定制产品页高频词、星小帮欧派'毛坯房→现代简约风成品'对比案例"
+    },
+    {
+      "keyword": "奶油风全屋定制衣柜颜色",
+      "category": "风格设计型",
+      "intent": "信息型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "奶油风2024-2026年快手家居持续热门风格，配合爱格288种花色卖点，可输出多条颜色搭配长尾内容",
+      "source_hint": "云略《2024家居家装社媒营销趋势》报告热门风格趋势、爱格板花色科普文标题"
+    },
+    {
+      "keyword": "新中式全屋定制实木颗粒板",
+      "category": "风格设计型",
+      "intent": "决策型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "新中式风+实木颗粒板（爱格/克诺斯邦主材）组合，是35-45岁有改善需求中产偏好，下沉市场新中产典型搜索路径",
+      "source_hint": "九树纯木等高端定制品牌关键词、知乎全屋定制保姆级指南风格分类"
+    },
+    {
+      "keyword": "极简无主灯全屋定制方案",
+      "category": "风格设计型",
+      "intent": "信息型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "无主灯设计是2025-2026持续高热词，与全屋定制吊顶/收纳一体化结合，是快手装修博主选题富矿",
+      "source_hint": "搜狐《2026家居短视频爆款内容排行榜》六类高互动题材、轻奢全屋定制案例库"
+    },
+    {
+      "keyword": "广州全屋定制工厂推荐",
+      "category": "地域型",
+      "intent": "本地服务型",
+      "estimated_search_volume": "高",
+      "competition": "高",
+      "rationale": "广州是全国定制家居产业地，本地+外地搜索量都极大，搜狐2026年广州源头工厂评测文阅读量证明搜索需求",
+      "source_hint": "搜狐《2026广州家定制源头工厂深度评测》、广州定制家居展览会CHFGZ官网"
+    },
+    {
+      "keyword": "深圳全屋定制哪家便宜又好",
+      "category": "地域型",
+      "intent": "本地服务型",
+      "estimated_search_volume": "高",
+      "competition": "高",
+      "rationale": "'便宜又好'是下沉用户最直白诉求，深圳新房+二手房翻新基数大，本地LBS搜索强，匹配快手本地生意聚宝盆",
+      "source_hint": "深圳艾美亚/科玛/一棵树等本地工厂SEO词、快手广告本地生意聚宝盆案例集"
+    },
+    {
+      "keyword": "惠州全屋定制本地工厂直营",
+      "category": "地域型",
+      "intent": "本地服务型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "惠州竞争烈度低于广深，'本地工厂直营'是惠州盛祥家具等本土品牌主推卖点，能精准接住惠州新房翻新人群",
+      "source_hint": "大众网《2026年4月惠州市全屋定制服务商推荐指南》、惠州盛祥家具/盛世居整装宣传词"
+    },
+    {
+      "keyword": "大湾区全屋定制送货上门",
+      "category": "地域型",
+      "intent": "本地服务型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "覆盖广深惠+东莞+佛山的统一搜索词，物流配送承诺是快手定制类目转化关键，差异化优于单城市词",
+      "source_hint": "大湾区家居展览资讯、品牌跨城配送服务介绍"
+    },
+    {
+      "keyword": "深圳二手房翻新全屋定制套餐",
+      "category": "地域型",
+      "intent": "本地服务型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "深圳二手房存量极大，翻新+定制柜组合是高客单需求，'套餐'承接快手下沉用户对一口价的偏好",
+      "source_hint": "惠州盛世居整装'适配二手房翻新'宣传、土巴兔深圳装修公司排名内容"
+    },
+    {
+      "keyword": "全屋定制避坑指南2026",
+      "category": "避坑对比型",
+      "intent": "避坑型",
+      "estimated_search_volume": "高",
+      "competition": "高",
+      "rationale": "'避坑指南'+年份是快手家居常青模板，年份更新可复用，老铁信任的'过来人'人设标配",
+      "source_hint": "未嘉《全屋定制爱格板避坑指南》、@装修导航研究员小红书避坑科普涨粉22万案例"
+    },
+    {
+      "keyword": "全屋定制9999套餐有什么坑",
+      "category": "避坑对比型",
+      "intent": "避坑型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "对标头部品牌一口价套餐做拆解，是建立专业人设的强内容，与品牌'不增项'卖点反向呼应",
+      "source_hint": "北京密云区政府《家居卖场再刮全屋定制一口价风》风险提示、新浪众测《看了朋友的报价单》"
+    },
+    {
+      "keyword": "全屋定制翻车现场救援",
+      "category": "避坑对比型",
+      "intent": "避坑型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "'翻车救援'是快手装修类爆款内容母题（与拆台/纠错号同源），戏剧冲突强，完播率高，可顺势导流到自家工厂",
+      "source_hint": "知乎《4个网红装修翻车现场》、快手家居博主刘老师爆款选题方向"
+    },
+    {
+      "keyword": "全屋定制报价单怎么看不被坑",
+      "category": "避坑对比型",
+      "intent": "避坑型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "B站头部视频《全屋定制报价单重点看这6点》是教科书选题，复刻到快手叠加老板出镜会更接地气",
+      "source_hint": "B站BV1vz4y1s7Mm《全屋定制报价单重点看这6点》、新浪众测《看了朋友的报价单全屋定制的坑》"
+    },
+    {
+      "keyword": "网红同款定制翻车后悔",
+      "category": "避坑对比型",
+      "intent": "避坑型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "结合'网红同款'+'后悔'双热词，蹭抖音/小红书爆款风的反向流量，老铁喜闻乐见",
+      "source_hint": "知乎《4个网红装修翻车现场，入住后每一天都想拆掉重装》、住小帮《小户型+榻榻米=后悔》"
+    },
+    {
+      "keyword": "小户型60平全屋定制收纳方案",
+      "category": "户型场景型",
+      "intent": "信息型",
+      "estimated_search_volume": "高",
+      "competition": "高",
+      "rationale": "广深惠刚需房主力60-90平，'收纳方案'承接租房改善需求，可输出系列短视频",
+      "source_hint": "知乎《榻榻米+柜子的16种组合设计小户型不装真的可惜》、装信通报价清单60平参考"
+    },
+    {
+      "keyword": "榻榻米衣柜书桌一体定制",
+      "category": "户型场景型",
+      "intent": "信息型",
+      "estimated_search_volume": "高",
+      "competition": "高",
+      "rationale": "次卧/儿童房三合一是高频户型场景，单条视频可同时讲三个柜，信息密度大，平台爆款率高",
+      "source_hint": "搜狐《小户型次卧变身榻榻米》、知乎榻榻米+柜子16种组合设计"
+    },
+    {
+      "keyword": "U型橱柜定制多少钱一米",
+      "category": "户型场景型",
+      "intent": "比价型",
+      "estimated_search_volume": "高",
+      "competition": "高",
+      "rationale": "橱柜是延米计价主战场，U型是大湾区中户型主流，'多少钱一米'是直接询单意图",
+      "source_hint": "板材百科平安树《延米怎么计算定制家具价格怎么算》、房天下橱柜计价词"
+    },
+    {
+      "keyword": "护墙板加电视柜一体化定制",
+      "category": "户型场景型",
+      "intent": "信息型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "护墙板+电视柜一体是2025-2026轻奢风落地必选项，客单价高，承接品牌全屋定制全品类卖点",
+      "source_hint": "易高家居全屋家具定制效果图分类、轻奢全屋定制案例展示主题"
+    },
+    {
+      "keyword": "儿童房上下铺定制带书桌",
+      "category": "户型场景型",
+      "intent": "信息型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "二胎/三胎政策下儿童房定制需求强，'上下铺+书桌'是大湾区学区房刚需，宝妈群体在快手活跃",
+      "source_hint": "知乎《榻榻米+柜子16种组合设计》儿童房章节、家居博主带货选题"
+    },
+    {
+      "keyword": "阳台改书房洗衣区柜子定制",
+      "category": "户型场景型",
+      "intent": "信息型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "广深惠多雨气候下阳台改造是高频场景，洗衣区+书房组合是2026年装修热门改造",
+      "source_hint": "大众网2026惠州全屋定制平台推荐含阳台柜品类、视频号家居行业运营策略阳台改造选题"
+    },
+    {
+      "keyword": "全屋定制工期多久能完工",
+      "category": "其他",
+      "intent": "信息型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "工期是决策最后一公里问题，配合'自有工厂交期可保障'卖点直接转化，下沉用户特别在意",
+      "source_hint": "知乎《做全屋定制进店前请先搞清楚这些》工期章节、惠州绿森林FAQ内容"
+    },
+    {
+      "keyword": "全屋定制售后多久保修",
+      "category": "其他",
+      "intent": "决策型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "售后承诺是快手老铁最关心的'信任最后一道闸'，对工厂直营品牌是天然加分项",
+      "source_hint": "中华全屋定制衣柜网售后服务条款、品牌官网保修承诺页面"
+    },
+    {
+      "keyword": "全屋定制下定金退款流程",
+      "category": "其他",
+      "intent": "避坑型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "受直播间套路定金事件影响，新华网/政府部门多次预警，'退款流程'是高警觉用户搜索词",
+      "source_hint": "新华网工厂直发调查、北京密云区政府一口价风险提示退款条款部分"
+    },
+    {
+      "keyword": "全屋定制和成品家具哪个划算",
+      "category": "其他",
+      "intent": "比价型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "处于决策上游的对比型问句，能截获尚未决定要不要定制的潜在客户，比同类型已决策词竞争小",
+      "source_hint": "知乎《橱柜和全屋定制的选购经验》、房天下《全屋定制选大品牌还是当地工厂》"
+    }
+  ]
+}

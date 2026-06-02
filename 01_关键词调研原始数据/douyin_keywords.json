@@ -1,0 +1,365 @@
+{
+  "platform": "抖音",
+  "keywords": [
+    {
+      "keyword": "全屋定制多少钱一平方",
+      "category": "价格预算型",
+      "intent": "比价型",
+      "estimated_search_volume": "极高",
+      "competition": "高",
+      "rationale": "抖音搜索下拉高频词，是用户决策前的首要疑问，钩子'多少钱一平方'在视频前3秒可直接破播放，匹配业主对价格透明卖点的关注",
+      "source_hint": "抖音搜索下拉 + 知乎同题热问 + 5118长尾词"
+    },
+    {
+      "keyword": "全屋定制报价单解析",
+      "category": "价格预算型",
+      "intent": "信息型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "百墨生127条爆款文案中明确出现'全屋定制行业不会告诉你的5个定价陷阱'类标题，'拆报价单'是经典抖音钩子，可直接对接明码标价卖点",
+      "source_hint": "百墨生.com装修家居127条爆款标题 + 抖音真实视频标题"
+    },
+    {
+      "keyword": "全屋定制20平多少钱",
+      "category": "价格预算型",
+      "intent": "比价型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "对应抖音直播间'20平18888'套餐话术的衍生搜索，用户用具体延米/平数搜价，决策意图强",
+      "source_hint": "新浪财经/中国企业家品牌周刊关于抖音直播全屋定制套餐报道"
+    },
+    {
+      "keyword": "全屋定制套餐增项陷阱",
+      "category": "价格预算型",
+      "intent": "避坑型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "搜狐'全屋定制增项揭秘 4个增项陷阱'高赞文章，抖音同主题视频破百万，直接呼应'不增项'卖点",
+      "source_hint": "搜狐 sohu.com/a/913755082 + 抖音搜索'全屋定制增项'下拉"
+    },
+    {
+      "keyword": "爱格板全屋定制多少钱",
+      "category": "板材材质型",
+      "intent": "比价型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "什么值得买'关于爱格板全屋定制引发的7个问题'爆款，抖音爱格板相关视频集中且报价不透明，正好契合品牌真材实料卖点",
+      "source_hint": "smzdm.com/p/apv5nnn9 + 抖音'爱格板贴纸'搜索下拉"
+    },
+    {
+      "keyword": "克诺斯邦和爱格板哪个好",
+      "category": "板材材质型",
+      "intent": "比价型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "腾龙别墅设计研究院'爱格板克诺斯邦和国产enf级到底差别有多大'对比类爆款，比较型钩子在抖音转化率高",
+      "source_hint": "tlbssj.com villa-materials对比文 + 知乎同主题问答"
+    },
+    {
+      "keyword": "ENF级板材和F4星哪个环保",
+      "category": "板材材质型",
+      "intent": "信息型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "ENF与F4星对比是抖音家居博主常用知识科普选题，用户对'甲醛0.025'有具体焦虑，直接绑定品牌检测报告卖点",
+      "source_hint": "知乎 zhuanlan.zhihu.com/p/16947504396 全屋定制什么板材最环保"
+    },
+    {
+      "keyword": "全屋定制板材怎么选",
+      "category": "板材材质型",
+      "intent": "信息型",
+      "estimated_search_volume": "极高",
+      "competition": "高",
+      "rationale": "新浪众测、知乎万字干货同主题大词，抖音搜索下拉前三，板材教学类视频是稳定流量入口",
+      "source_hint": "新浪众测zhongce.sina.com.cn/iframe/article/view/189316 + 抖音下拉"
+    },
+    {
+      "keyword": "进口板材真的比国产好吗",
+      "category": "板材材质型",
+      "intent": "避坑型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "对立式钩子，对应知乎'市面上有没有比爱格更好的板材品牌'同质问题，抖音质疑式标题完播率高",
+      "source_hint": "知乎 question/14635837178 + 行业测评类视频反复出现"
+    },
+    {
+      "keyword": "全屋定制工厂直营",
+      "category": "工厂直营型",
+      "intent": "决策型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "速递信息'2026深圳全屋定制本土源头工厂凭什么碾压连锁'明确以工厂直营为核心卖点，KZKZ/漫维等品牌都用这个词在抖音引流",
+      "source_hint": "cnblogs.com/-1688/p/20021582 深圳工厂评测 + 漫维全屋定制抖音号"
+    },
+    {
+      "keyword": "源头工厂全屋定制可参观",
+      "category": "工厂直营型",
+      "intent": "决策型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "抖音家居老板娘人设常用'带你逛工厂'钩子，OEA全屋定制超市抖音爆火主打这个角度",
+      "source_hint": "家居品牌网taoci10.com OEA抖音案例报道"
+    },
+    {
+      "keyword": "全屋定制工厂店和品牌店区别",
+      "category": "工厂直营型",
+      "intent": "信息型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "知乎'做柜子应该找全屋定制还是工厂'高赞问题，抖音对比类视频常用此选题",
+      "source_hint": "知乎 question/516655628"
+    },
+    {
+      "keyword": "全屋定制找工厂还是大牌",
+      "category": "工厂直营型",
+      "intent": "比价型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "符合抖音用户在欧派/索菲亚和本地工厂之间犹豫的真实搜索行为，钩子直接命中工厂直营优势",
+      "source_hint": "知乎/腾讯新闻同主题对比文章 + 抖音相关视频高频出现"
+    },
+    {
+      "keyword": "广州全屋定制推荐",
+      "category": "地域型",
+      "intent": "本地服务型",
+      "estimated_search_volume": "高",
+      "competition": "高",
+      "rationale": "网易'广州全屋定制哪家更专业 2026五大品牌权威评测'抖音同步分发，地域+推荐是本地服务最强检索词",
+      "source_hint": "163.com KIN4U6QL广州全屋定制品牌评测 + 抖音POI地域搜索"
+    },
+    {
+      "keyword": "深圳南山区全屋定制",
+      "category": "地域型",
+      "intent": "本地服务型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "精赢智'2026年深圳南山区全屋定制TOP8品牌榜单'专门做了南山区下钻词，抖音同城流量按区匹配精准",
+      "source_hint": "jingyingzhi.com/news/17083 南山区榜单"
+    },
+    {
+      "keyword": "惠州全屋定制工厂",
+      "category": "地域型",
+      "intent": "本地服务型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "大众网'2026惠州市全屋定制平台推荐'+木思家具厂在抖音直推工厂地址，惠州+工厂是低竞争精准词",
+      "source_hint": "dzwww.com 50aaf0335d17630惠州榜单 + hzmusi.com工厂"
+    },
+    {
+      "keyword": "广州番禺全屋定制工厂直销",
+      "category": "地域型",
+      "intent": "本地服务型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "番禺是广东定制家具产业聚集区，抖音本地工厂常用'番禺源头'+'工厂直销'双钩子，地域精准度极高",
+      "source_hint": "广州番禺南村定制家具产业带 + 抖音本地工厂账号高频用词"
+    },
+    {
+      "keyword": "深圳宝安区全屋定制工厂",
+      "category": "地域型",
+      "intent": "本地服务型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "宝安漫维等源头工厂直接以宝安+工厂为定位，符合用户'就近+省钱'搜索习惯",
+      "source_hint": "深圳漫维全屋定制宝安源头工厂资料 + 抖音同城检索"
+    },
+    {
+      "keyword": "大湾区全屋定制推荐",
+      "category": "地域型",
+      "intent": "决策型",
+      "estimated_search_volume": "低",
+      "competition": "低",
+      "rationale": "新兴长尾词，覆盖广深惠跨城用户，抖音搜索竞争极低，便于品牌占位",
+      "source_hint": "粤港澳大湾区家居业相关行业报告"
+    },
+    {
+      "keyword": "全屋定制避坑指南",
+      "category": "避坑对比型",
+      "intent": "避坑型",
+      "estimated_search_volume": "极高",
+      "competition": "高",
+      "rationale": "抖音'装修避坑'话题超百亿播放，'含泪揭秘全屋定制的11大坑'单条破百万赞，是抖音家居最稳爆款选题",
+      "source_hint": "抖音 m.douyin.com/share/video/7091271109529603360 11大坑视频"
+    },
+    {
+      "keyword": "全屋定制最离谱的翻车",
+      "category": "避坑对比型",
+      "intent": "避坑型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "'最离谱的全屋定制'是抖音真实下拉词，反差/翻车类内容完播率高，可用作避坑视频钩子",
+      "source_hint": "抖音搜索 '最离谱的全屋定制' 下拉词"
+    },
+    {
+      "keyword": "全屋定制18888真的便宜吗",
+      "category": "避坑对比型",
+      "intent": "避坑型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "北京密云政府消保提示 + 新浪财经直接讨论一口价18888套餐套路，对比型质疑标题在抖音完播率高",
+      "source_hint": "bjmy.gov.cn/zwgk一口价馅饼陷阱风险提示 + cj.sina.com.cn直播间全屋定制是陷阱"
+    },
+    {
+      "keyword": "全屋定制直播间能不能买",
+      "category": "避坑对比型",
+      "intent": "避坑型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "新浪财经'直播间里的全屋定制 是陷阱还是馅饼'热议话题，抖音用户直接搜该疑问",
+      "source_hint": "cj.sina.com.cn/articles/view/7857141524 + 抖音直播相关讨论"
+    },
+    {
+      "keyword": "全屋定制按延米还是投影面积",
+      "category": "避坑对比型",
+      "intent": "信息型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "什么值得买'全屋定制一般多少钱一平 把定制柜价格讲透'+整木网'怎么算价格猫腻'明确点出延米/投影/展开面积三种算法是核心避坑点",
+      "source_hint": "post.smzdm.com/p/a5o60ww7 + cnzhengmu.com show-6-123812"
+    },
+    {
+      "keyword": "小户型全屋定制收纳设计",
+      "category": "户型场景型",
+      "intent": "信息型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "抖音'空间魔法'/'小户型显大10个技巧'是稳定爆款选题，OEA等品牌靠此类内容月增数百加盟",
+      "source_hint": "搜狐 1003455030_122613835 家居短视频6类爆款题材 + 家居品牌网OEA抖音案例"
+    },
+    {
+      "keyword": "榻榻米全屋定制效果图",
+      "category": "户型场景型",
+      "intent": "展示型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "榻榻米是抖音家居高搜索词，效果图类视频用户停留时长高，可对接卧室/书房二合一户型",
+      "source_hint": "大众网惠州榜单专门列出'榻榻米/玄关柜/阳台柜'细分品类 + 抖音榻榻米话题"
+    },
+    {
+      "keyword": "二手房翻新全屋定制案例",
+      "category": "户型场景型",
+      "intent": "展示型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "抖音#旧房改造话题317.6亿播放，老房翻新是粤港澳大湾区刚需，120㎡老房翻新全记录类标题已是爆款模板",
+      "source_hint": "界面新闻jiemian.com/article/6856122 旧房改造话题 + 百墨生爆款标题样本"
+    },
+    {
+      "keyword": "精装房全屋定制怎么搭",
+      "category": "户型场景型",
+      "intent": "信息型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "抖音真实搜索下拉词'精装房全屋定制如何避坑'，对应大湾区精装房交付潮的真实需求",
+      "source_hint": "抖音搜索'精装房全屋定制如何避坑' 真实下拉"
+    },
+    {
+      "keyword": "阳台柜定制效果图",
+      "category": "户型场景型",
+      "intent": "展示型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "惠州/广州榜单细分'阳台柜定制'为单独品类，抖音洗衣阳台改造类视频流量稳定",
+      "source_hint": "大众网惠州榜单 4f3b0ca96417632阳台柜"
+    },
+    {
+      "keyword": "玄关柜定制尺寸",
+      "category": "户型场景型",
+      "intent": "信息型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "合生雅居'全屋定制柜子尺寸设计标准'类干货是抖音家居IP标配内容，玄关是流量入口场景",
+      "source_hint": "gdhopsoon.com/displaynews 合生雅居尺寸标准 + 抖音玄关柜搜索下拉"
+    },
+    {
+      "keyword": "奶油风全屋定制效果图",
+      "category": "风格设计型",
+      "intent": "展示型",
+      "estimated_search_volume": "高",
+      "competition": "高",
+      "rationale": "法式奶油风是抖音2025-2026持续顶流风格，效果图类视频完播+收藏率俱高，匹配中产女性目标客户",
+      "source_hint": "crosplus.com 全屋定制效果图 + 抖音奶油风家装话题"
+    },
+    {
+      "keyword": "极简风全屋定制无主灯",
+      "category": "风格设计型",
+      "intent": "展示型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "极简+无主灯是抖音家居最稳定的双关键词组合，对应25-40岁中产审美",
+      "source_hint": "抖音家居博主常用标签 + 行业报告6类高互动题材"
+    },
+    {
+      "keyword": "原木风全屋定制爱格板",
+      "category": "风格设计型",
+      "intent": "决策型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "风格(原木风)+板材(爱格)双重锚点，抖音爱格板贴纸/木纹相关视频集中，转化路径清晰",
+      "source_hint": "抖音'爱格板贴纸'搜索下拉 + 俪曼家居爱格板攻略"
+    },
+    {
+      "keyword": "侘寂风全屋定制案例",
+      "category": "风格设计型",
+      "intent": "展示型",
+      "estimated_search_volume": "中",
+      "competition": "中",
+      "rationale": "侘寂风2024-2026持续在抖音家居走红，案例展示型视频收藏率高，对接中高端业主",
+      "source_hint": "抖音家居高互动题材 + 网易豪宅场景全屋定制评测"
+    },
+    {
+      "keyword": "新中式全屋定制",
+      "category": "风格设计型",
+      "intent": "决策型",
+      "estimated_search_volume": "高",
+      "competition": "高",
+      "rationale": "经典大词，抖音稳定流量入口，匹配大湾区中产改善型业主审美偏好",
+      "source_hint": "全屋定制行业品类报告 + 抖音风格大词"
+    },
+    {
+      "keyword": "全屋定制黄金尺寸",
+      "category": "其他",
+      "intent": "信息型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "住小帮抖音视频'做定制衣柜牢记这些黄金尺寸 商家再也不会糊弄你'是该选题爆款模板，知识科普类高完播",
+      "source_hint": "住小帮m.zhuxiaobang.com video/7350474749509796367"
+    },
+    {
+      "keyword": "全屋定制反弹器五金",
+      "category": "其他",
+      "intent": "信息型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "抖音真实搜索词'全屋定制反弹器'下拉，五金细节类内容完播率高且能展示工艺细节",
+      "source_hint": "抖音搜索 '全屋定制反弹器' 真实下拉"
+    },
+    {
+      "keyword": "全屋定制交期多久",
+      "category": "其他",
+      "intent": "决策型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "交期是签单临门一脚问题，抖音直播间常被问及，匹配工厂直营'交期可保障'卖点",
+      "source_hint": "抖音直播话术合集 + 知乎全屋定制套路问答"
+    },
+    {
+      "keyword": "全屋定制和木工打柜子哪个划算",
+      "category": "其他",
+      "intent": "比价型",
+      "estimated_search_volume": "高",
+      "competition": "中",
+      "rationale": "抖音老李增长学院《家居行业白皮书》明确列为高搜索决策类问题，对比型选题完播稳",
+      "source_hint": "dy.ligen.cn家居行业白皮书 + 知乎同题热问"
+    },
+    {
+      "keyword": "全屋定制环保检测报告",
+      "category": "其他",
+      "intent": "决策型",
+      "estimated_search_volume": "中",
+      "competition": "低",
+      "rationale": "网易2026广州全屋定制评测明确建议消费者'要求品牌提供第三方检测报告'，对接品牌ENF/F4检测卖点",
+      "source_hint": "163.com KIN4U6QL广州评测 关于第三方检测报告的购买建议"
+    }
+  ]
+}
